@@ -143,3 +143,7 @@ python tools/symbolize_crash.py --pull --debug-dir build/debug
 | `src/monitor.cpp` | One-second monitor thread. |
 | `src/ui.cpp` | BSML settings page. |
 | `src/logfile.cpp` | Log file paths and writes. |
+
+## License
+
+MIT. See [LICENSE](LICENSE).
